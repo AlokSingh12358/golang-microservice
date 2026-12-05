@@ -6,8 +6,8 @@ import (
 
 func main() {
 	fmt.Println("This is first print statement.")
-	//simpleMathOperations(10,20,30);
-	//loopAndConditionals(15);
+	simpleMathOperations(10,20,30);
+	loopAndConditionals(15);
 	slicesAndArrays(10);
 }
 
@@ -73,6 +73,16 @@ func slicesAndArrays(num int){
 		}
 		control = control-1
 	}
+
+	var array5 [5]int
+	array5 = [5]int{1,2,3,4,5}
+	slice5:= []int{6,7,8,9,10}
+	for i:=0;i<len(array5);i++ {
+		slice5=append(slice5, array5[i])
+	}
+	for i:=0;i<len(slice5);i++ {
+		fmt.Printf("-------------------Slice %v element is %v\n", i, slice5[i])
+	}
 }
 
 func loopAndConditionals(loopLength int){
@@ -91,6 +101,17 @@ func loopAndConditionals(loopLength int){
 			fmt.Printf("%v\n",i)
 		}
 	}
+
+	var a int = 5
+	for i:=0;i<=a;i++ {
+		if i <= 2 {
+			fmt.Printf("-------------------i is less than or equal to 2\n")
+		} else if i <5 {
+			fmt.Printf("-------------------i is between 3 and 4\n")
+		} else {
+			fmt.Printf("-------------------i is 5\n")
+		}
+	}
 }
 
 
@@ -102,4 +123,8 @@ func simpleMathOperations(a int, b int, c int) {
 	fmt.Printf("Multiply is :%v\n",multiply);
 	fmt.Println("Divide is : " , division);
 	fmt.Println("Add is : ",addition,"\nfinally, mod is ", mod);
+	var anan int
+	anan = 20
+	bnan :=10
+	fmt.Printf("-------------------Value of a is %v and b is %v\n", anan, bnan)
 }
